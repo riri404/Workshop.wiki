@@ -118,7 +118,8 @@ An object of class RegistryObject, with type Block.
 ```
 NotScaredOfLambdas nsol = () -> System.out.println("I'm not scared of lambdas");
 ```
-
+# Sample Program
+[Java Introduction Program](https://github.com/en4395/Java_Introduction/tree/main/src)
 # Other Resources to Learn Java
 * Web tutorials: 
   * w3schools: https://www.w3schools.com/java
