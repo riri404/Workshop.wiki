@@ -1,11 +1,11 @@
-1. Copy the MDK folder/directory to wherever you'd like your project to be  
+1. Copy the MDK folder to a new project directory
 <img src="https://github.com/en4395/Workshop_Images/blob/main/IntelliJ_Setup_1.PNG" width="550">  
 
 2. Delete the 4 files with .txt extension  
 
 <img src="https://github.com/en4395/Workshop_Images/blob/main/IntelliJ_Setup_2.PNG" width="550">  
 
-3. Rename the project folder to the desired name of your mod  
+3. Rename the project folder to your mod's name  
 
 <img src="https://github.com/en4395/Workshop_Images/blob/main/IntelliJ_Setup_3.PNG" width="200">  
 
