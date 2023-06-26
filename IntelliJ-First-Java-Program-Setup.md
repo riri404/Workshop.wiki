@@ -17,7 +17,7 @@
 
 # Writing and Running a Program
 1. Create main() method​
-2. Use System.out.println() to display message​
+2. Use `System.out.println()` to display message​
 3. Click “Run ‘HelloWorld.java’”  
 <img src=https://github.com/en4395/Workshop_Images/blob/main/Initial_Setup/First_project_setup_4.PNG width=550>  
 
