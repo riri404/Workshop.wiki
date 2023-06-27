@@ -14,10 +14,10 @@ This command produced your project’s .jar file, which is stored in directory Y
 <img src=https://github.com/en4395/Workshop_Images/blob/main/MultiMC/MultiMC_setup_3.PNG width=550>  
 <img src=https://github.com/en4395/Workshop_Images/blob/main/MultiMC/MultiMC_setup_4.PNG width=550>  
 
-4. Select your instance’s icon, and open “Edit Instance”  
+4. Select your instance’s icon and open “Edit Instance”  
 <img src=https://github.com/en4395/Workshop_Images/blob/main/MultiMC/MultiMC_setup_5.PNG width=550>  
 
-5. Click “Install Forge”, and choose recommended Forge version  
+5. Click “Install Forge” and choose recommended Forge version  
 <img src=https://github.com/en4395/Workshop_Images/blob/main/MultiMC/MultiMC_setup_6.PNG width=550>
  
 <img src=https://github.com/en4395/Workshop_Images/blob/main/MultiMC/MultiMC_setup_7.PNG width=550>  
