@@ -13,12 +13,12 @@
 We will navigate the platform togther now!
 Check out the latest Forge MDK: https://docs.minecraftforge.net/en/1.20.x/
 
-   1. ## Prerequisites: 
+   1. ## Prerequisites
        * An installation of the Java 17 Development Kit (JDK) and 64-bit Java Virtual Machine (JVM). Forge recommends and officially supports [Eclipse 
          Temurin](https://adoptium.net/temurin/releases?version=17).
        * An installation of a Java IDE, ideally IntelliJ.
 
-   2. ## Install Forge MDK:
+   2. ## Install Forge MDK
         [Downlaod MDK](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.20.html)
        * Choose the desired Minecraft version and click on the "Download Recommended" button or select a specific version if needed.
        * Download the Forge installer for your operating system.
@@ -27,7 +27,7 @@ Check out the latest Forge MDK: https://docs.minecraftforge.net/en/1.20.x/
       ![image](https://github.com/riri404/Workshop/assets/76566650/86c04eba-060d-4d2b-baf9-f3137d1a9974)
 
 
-   3. ## Create a New Forge Project:
+   3. ## Create a New Forge Project
        * Open your preferred Integrated Development Environment (IDE) such as IntelliJ IDEA or Eclipse.
        * Create a new Java project.
        * Set up the project's build path to include the Forge MDK libraries. Refer to the IDE's documentation for detailed instructions on setting up the build path.
@@ -83,7 +83,7 @@ Check out the latest Forge MDK: https://docs.minecraftforge.net/en/1.20.x/
         authors="Author" //Author(s) of the mod
         description="Lets you craft dirt into diamonds. This is a traditional mod that has existed for eons. It is ancient."
         ```
-        ###  Mod Entrypoints:
+        ###  Mod Entrypoints
           * Entrypoints are essentially the starting point for executing the mod. The entrypoint itself is determined by the language loader used in the mods.toml.
           * The javafml language loader is provided by Forge for the Java programming language.
           * The entrypoint is defined using a public class with the `@Mod` annotation.
@@ -101,7 +101,7 @@ Check out the latest Forge MDK: https://docs.minecraftforge.net/en/1.20.x/
           }
           ```
 
-        ###  Build and Test Your Mod with Gradle:
+        ###  Build and Test Your Mod with Gradle
           * In your IDE, find the Gradle panel or window. This panel allows you to execute various Gradle tasks.
           * Expand the tasks tree and locate the `build` task. This task compiles your mod's source code, resolves dependencies, and creates a JAR file.
           * Run the `build` task. This will trigger the Gradle build process for your mod.
