@@ -12,6 +12,9 @@ Welcome to the Workshop wiki!
 
 
 The content on the right-hand side of this wiki page provides:
-    * Deeper explanation of the content of this workshop
-    * Resources and tools used in this workshop
-    * Other cool stuff!
+
+  * Deeper explanation of the content of this workshop
+
+  * Resources and tools used in this workshop
+
+  * Other cool stuff!
