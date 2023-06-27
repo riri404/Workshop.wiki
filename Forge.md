@@ -19,9 +19,13 @@ Check out the latest Forge MDK: https://docs.minecraftforge.net/en/1.20.x/
        * An installation of a Java IDE, ideally IntelliJ.
 
    2. ## Install Forge MDK:
+        [Downlaod MDK](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.20.html)
        * Choose the desired Minecraft version and click on the "Download Recommended" button or select a specific version if needed.
        * Download the Forge installer for your operating system.
        * Extract the downloaded MDK into an empty directory. This will be your mod’s directory, which should now contain some gradle files and a `src` subdirectory containing the example mod.
+       
+      ![image](https://github.com/riri404/Workshop/assets/76566650/86c04eba-060d-4d2b-baf9-f3137d1a9974)
+
 
    3. ## Create a New Forge Project:
        * Open your preferred Integrated Development Environment (IDE) such as IntelliJ IDEA or Eclipse.
@@ -102,7 +106,17 @@ Check out the latest Forge MDK: https://docs.minecraftforge.net/en/1.20.x/
           * Expand the tasks tree and locate the `build` task. This task compiles your mod's source code, resolves dependencies, and creates a JAR file.
           * Run the `build` task. This will trigger the Gradle build process for your mod.
           * Wait for the build process to complete. Gradle will display the progress and any errors or warnings encountered during the build, if the build is successful you can ignore the warnings.
+     
+           ![image](https://github.com/riri404/Workshop/assets/76566650/1a0bb0a2-028f-43e4-affd-5504caa034b2)
+           
+           Once we can see that the runClient task is in motion we can start playing with our mod!
+           ![image](https://github.com/riri404/Workshop/assets/76566650/04d64496-996b-4c6e-acf6-c0edf1fb6f8d)
+
+***
+After modifying the code and running it we will be greeted by the Minecraft launcher that will allow us to test out our mod 
 
  
+![image](https://github.com/riri404/Workshop/assets/76566650/8ba951bc-e421-4ef1-a2ae-2932f0c59a87)
+
 
 
