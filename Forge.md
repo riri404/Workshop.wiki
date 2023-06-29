@@ -8,6 +8,11 @@
 * Forge simplifies the modding process by providing a framework that handles many of the technical aspects of mod development.
 * It provides an extensive API (Application Programming Interface) that allows modders to interact with Minecraft's code and add new features.
 
+### Deployment Diagram:   
+
+![image](https://github.com/riri404/Workshop/assets/76566650/3a5ca6fe-37d2-453d-ac38-288d7523ac63)
+
+Forge plays a vital role in the deployment as it serves as the communication bridge. The Forge API establishes a network connection between the physical computer and the Minecraft front-end servers. This enables seamless and efficient communication between the different components, ensuring a smooth gaming experience. Forge acts as the intermediary, facilitating the transfer of data and commands, and ensuring synchronization between the Minecraft front-end servers and the databases.
 
 # Walkthrough
 We will navigate the platform togther now!
@@ -23,7 +28,8 @@ Check out the latest Forge MDK: https://docs.minecraftforge.net/en/1.20.x/
        * Choose the desired Minecraft version and click on the "Download Recommended" button or select a specific version if needed.
        * Download the Forge installer for your operating system.
        * Extract the downloaded MDK into an empty directory. This will be your mod’s directory, which should now contain some gradle files and a `src` subdirectory containing the example mod.
-       
+ 
+   
       ![image](https://github.com/riri404/Workshop/assets/76566650/86c04eba-060d-4d2b-baf9-f3137d1a9974)
 
 
