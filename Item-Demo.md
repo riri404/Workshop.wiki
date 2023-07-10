@@ -1,1 +1,3 @@
-_**## Step 1: Set up the Registration Class**_
+## Step 1: Create a Registration Class
+
+* **Create a new Java class called "Registration".**
