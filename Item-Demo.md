@@ -1,1 +1,1 @@
-## Step 1: Set up the Registration Class
+_**## Step 1: Set up the Registration Class**_
