@@ -23,7 +23,7 @@
 * Describe the scope of variables and methods
 * The first keyword in declaring a variable or method
 * Sensitive or irrelevant information should not accessed outside of a class/file
-* Access specifiers [1], in order of most restrictive to most accessible:
+* Access specifiers [1], in order of most accessible to most restrictive:
   * `public` (class, package, subclass, global)
   * `protected` (class, package, subclass)
   * Default–when no modifier is given (class, package)
